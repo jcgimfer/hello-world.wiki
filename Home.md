@@ -16,5 +16,9 @@ Welcome to the hello-world wiki!
 2. Segundo
 3. Tercero
 
+> Este es un comentario
+no se si sigue en esta línea
+y hasta cuando
 
+¿Hasta aquí?
 

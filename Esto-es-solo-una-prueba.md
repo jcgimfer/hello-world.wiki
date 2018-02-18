@@ -1,1 +1,0 @@
-[Esto es solo una prueba](https://github.com/jcgimfer/hello-world/wiki#esto-es-solo-una-prueba)
